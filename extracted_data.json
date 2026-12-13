@@ -1,0 +1,748 @@
+{
+  "schema_version": "1.0",
+  "generated_at": "2026-12-13T19:42:26.171166+00:00",
+  "sources": [
+    {
+      "tool": "Claude Code",
+      "root_path": "C:\\Users\\micha\\לימודים שנה ב\\Malka Brook\\Angular_Learning_center\\.claude\\docs",
+      "files": [
+        {
+          "path": "C:\\Users\\micha\\לימודים שנה ב\\Malka Brook\\Angular_Learning_center\\.claude\\docs\\architecture.md",
+          "last_modified": "2026-12-13T19:41:06.894087+00:00"
+        }
+      ]
+    },
+    {
+      "tool": "Claude Code",
+      "root_path": "C:\\Users\\micha\\לימודים שנה ב\\Malka Brook\\Angular_Learning_center\\.claude\\docs",
+      "files": [
+        {
+          "path": "C:\\Users\\micha\\לימודים שנה ב\\Malka Brook\\Angular_Learning_center\\.claude\\docs\\design.md",
+          "last_modified": "2026-12-13T19:41:22.905067+00:00"
+        }
+      ]
+    },
+    {
+      "tool": "Claude Code",
+      "root_path": "C:\\Users\\micha\\לימודים שנה ב\\Malka Brook\\Angular_Learning_center",
+      "files": [
+        {
+          "path": "C:\\Users\\micha\\לימודים שנה ב\\Malka Brook\\Angular_Learning_center\\CLAUDE.md",
+          "last_modified": "2026-12-13T19:41:40.741730+00:00"
+        }
+      ]
+    },
+    {
+      "tool": "GitHub Copilot",
+      "root_path": "C:\\Users\\micha\\לימודים שנה ב\\Malka Brook\\Angular_Learning_center\\.github\\instructions",
+      "files": [
+        {
+          "path": "C:\\Users\\micha\\לימודים שנה ב\\Malka Brook\\Angular_Learning_center\\.github\\instructions\\data-and-services.md",
+          "last_modified": "2026-12-13T19:41:54.187989+00:00"
+        }
+      ]
+    },
+    {
+      "tool": "GitHub Copilot",
+      "root_path": "C:\\Users\\micha\\לימודים שנה ב\\Malka Brook\\Angular_Learning_center\\.github\\instructions",
+      "files": [
+        {
+          "path": "C:\\Users\\micha\\לימודים שנה ב\\Malka Brook\\Angular_Learning_center\\.github\\instructions\\ui-and-translations.md",
+          "last_modified": "2026-12-13T19:42:10.030709+00:00"
+        }
+      ]
+    }
+  ],
+  "items": {
+    "decisions": [
+      {
+        "id": "angular-version",
+        "title": "Angular Version",
+        "summary": "Using Angular 22 with standalone components.",
+        "tags": [
+          "angular",
+          "version",
+          "standalone-components"
+        ],
+        "source": {
+          "tool": "Claude Code",
+          "file": "C:\\Users\\micha\\לימודים שנה ב\\Malka Brook\\Angular_Learning_center\\.claude\\docs\\architecture.md",
+          "anchor": "## Overview",
+          "line_range": [
+            1,
+            2
+          ]
+        },
+        "observed_at": "N/A"
+      },
+      {
+        "id": "server-side-rendering",
+        "title": "Server-Side Rendering",
+        "summary": "Using SSR + hydration with main.ts, app.config.ts, app.config.server.ts, app.routes.server.ts, and Express server.",
+        "tags": [
+          "ssr",
+          "hydration",
+          "server-rendering"
+        ],
+        "source": {
+          "tool": "Claude Code",
+          "file": "C:\\Users\\micha\\לימודים שנה ב\\Malka Brook\\Angular_Learning_center\\.claude\\docs\\architecture.md",
+          "anchor": "## Overview",
+          "line_range": [
+            3,
+            4
+          ]
+        },
+        "observed_at": "N/A"
+      },
+      {
+        "id": "no-backend",
+        "title": "No Backend",
+        "summary": "No backend, all data is in memory, and nothing is sent over HTTP.",
+        "tags": [
+          "no-backend",
+          "in-memory-data"
+        ],
+        "source": {
+          "tool": "Claude Code",
+          "file": "C:\\Users\\micha\\לימודים שנה ב\\Malka Brook\\Angular_Learning_center\\.claude\\docs\\architecture.md",
+          "anchor": "## Overview",
+          "line_range": [
+            5,
+            6
+          ]
+        },
+        "observed_at": "N/A"
+      },
+      {
+        "id": "css-component-scoped",
+        "title": "Component-scoped CSS only",
+        "summary": "Each component has its own .css file (Angular emulated view encapsulation).",
+        "tags": [
+          "styling",
+          "component"
+        ],
+        "source": {
+          "tool": "Claude Code",
+          "file": "C:\\Users\\micha\\לימודים שנה ב\\Malka Brook\\Angular_Learning_center\\.claude\\docs\\design.md",
+          "anchor": "## Styling approach",
+          "line_range": [
+            1,
+            2
+          ]
+        },
+        "observed_at": null
+      },
+      {
+        "id": "no-ui-library",
+        "title": "No UI library",
+        "summary": "No Angular Material, Bootstrap or Tailwind. Every style is hand-written.",
+        "tags": [
+          "styling",
+          "library"
+        ],
+        "source": {
+          "tool": "Claude Code",
+          "file": "C:\\Users\\micha\\לימודים שנה ב\\Malka Brook\\Angular_Learning_center\\.claude\\docs\\design.md",
+          "anchor": "## Styling approach",
+          "line_range": [
+            3
+          ]
+        },
+        "observed_at": null
+      },
+      {
+        "id": "inline-styles-registration-form",
+        "title": "Inline styles in the registration form",
+        "summary": "The form's error, success and debug colors are set with style=\"...\" attributes in registration.html.",
+        "tags": [
+          "styling",
+          "registration"
+        ],
+        "source": {
+          "tool": "Claude Code",
+          "file": "C:\\Users\\micha\\לימודים שנה ב\\Malka Brook\\Angular_Learning_center\\.claude\\docs\\design.md",
+          "anchor": "## Styling approach",
+          "line_range": [
+            5
+          ]
+        },
+        "observed_at": null
+      },
+      {
+        "id": "no-set-font",
+        "title": "No set font",
+        "summary": "Text renders in the browser's default font, because no font-family is declared anywhere.",
+        "tags": [
+          "styling",
+          "font"
+        ],
+        "source": {
+          "tool": "Claude Code",
+          "file": "C:\\Users\\micha\\לימודים שנה ב\\Malka Brook\\Angular_Learning_center\\.claude\\docs\\design.md",
+          "anchor": "## Styling approach",
+          "line_range": [
+            6
+          ]
+        },
+        "observed_at": null
+      },
+      {
+        "id": "color-budget-warning",
+        "title": "Budget: the production build warns when a component stylesheet passes 4kB and fails at 8kB",
+        "summary": "The production build warns when a component stylesheet passes 4kB and fails at 8kB.",
+        "tags": [
+          "styling",
+          "budget"
+        ],
+        "source": {
+          "tool": "Claude Code",
+          "file": "C:\\Users\\micha\\לימודים שנה ב\\Malka Brook\\Angular_Learning_center\\.claude\\docs\\design.md",
+          "anchor": "## Styling approach",
+          "line_range": [
+            7
+          ]
+        },
+        "observed_at": null
+      },
+      {
+        "id": "Standalone components only",
+        "title": "Standalone components only",
+        "summary": "Each component lists its own imports and is bootstrapped from src/main.ts.",
+        "tags": [
+          "architecture",
+          "components"
+        ],
+        "source": {
+          "tool": "Claude Code",
+          "file": "CLAUDE.md",
+          "anchor": "## Architecture",
+          "line_range": [
+            10,
+            11
+          ]
+        },
+        "observed_at": null
+      },
+      {
+        "id": "Layout",
+        "title": "Layout",
+        "summary": "App renders Navbar and router-outlet. Adding a page requires a route and link.",
+        "tags": [
+          "architecture",
+          "routing"
+        ],
+        "source": {
+          "tool": "Claude Code",
+          "file": "CLAUDE.md",
+          "anchor": "## Architecture",
+          "line_range": [
+            14,
+            15
+          ]
+        },
+        "observed_at": null
+      },
+      {
+        "id": "Server render modes",
+        "title": "Server render modes",
+        "summary": "Prerenders routes except courses/:id, which is server-rendered per request.",
+        "tags": [
+          "architecture",
+          "routing"
+        ],
+        "source": {
+          "tool": "Claude Code",
+          "file": "CLAUDE.md",
+          "anchor": "## Architecture",
+          "line_range": [
+            20,
+            21
+          ]
+        },
+        "observed_at": null
+      },
+      {
+        "id": "Data",
+        "title": "Data",
+        "summary": "CourseService holds in-memory, hard-coded course array. No HTTP backend.",
+        "tags": [
+          "architecture",
+          "data"
+        ],
+        "source": {
+          "tool": "Claude Code",
+          "file": "CLAUDE.md",
+          "anchor": "## Architecture",
+          "line_range": [
+            24,
+            25
+          ]
+        },
+        "observed_at": null
+      },
+      {
+        "id": "Forms",
+        "title": "Forms",
+        "summary": "Registration uses template-driven forms bound to a typed object.",
+        "tags": [
+          "forms"
+        ],
+        "source": {
+          "tool": "Claude Code",
+          "file": "CLAUDE.md",
+          "anchor": "## Forms",
+          "line_range": [
+            30,
+            31
+          ]
+        },
+        "observed_at": null
+      },
+      {
+        "id": "SSR caveat",
+        "title": "SSR caveat",
+        "summary": "Browser-only APIs need guarding during prerender and SSR.",
+        "tags": [
+          "SSR"
+        ],
+        "source": {
+          "tool": "Claude Code",
+          "file": "CLAUDE.md",
+          "anchor": "## SSR caveat",
+          "line_range": [
+            34,
+            35
+          ]
+        },
+        "observed_at": null
+      },
+      {
+        "id": "course-data-source",
+        "title": "Course Data Source",
+        "summary": "Course data is hard-coded in-memory array owned by the root-provided CourseService.",
+        "tags": [
+          "data-source",
+          "course-data"
+        ],
+        "source": {
+          "tool": "GitHub Copilot",
+          "file": "C:\\Users\\micha\\לימודים שנה ב\\Malka Brook\\Angular_Learning_center\\.github\\instructions\\data-and-services.md",
+          "anchor": "## Data sources and boundaries",
+          "line_range": [
+            1,
+            4
+          ]
+        },
+        "observed_at": "2023-10-26"
+      },
+      {
+        "id": "registration-data-source",
+        "title": "Registration Data Source",
+        "summary": "Registration book choices are hard-coded string array owned by the Registration component.",
+        "tags": [
+          "data-source",
+          "registration-data"
+        ],
+        "source": {
+          "tool": "GitHub Copilot",
+          "file": "C:\\Users\\micha\\לימודים שנה ב\\Malka Brook\\Angular_Learning_center\\.github\\instructions\\data-and-services.md",
+          "anchor": "## Data sources and boundaries",
+          "line_range": [
+            5,
+            8
+          ]
+        },
+        "observed_at": "2023-10-26"
+      },
+      {
+        "id": "no-backend-integration",
+        "title": "No Backend Integration",
+        "summary": "There is no backend, HttpClient provider, HTTP request, global state store, browser storage, or persistence.",
+        "tags": [
+          "no-backend",
+          "no-persistence"
+        ],
+        "source": {
+          "tool": "GitHub Copilot",
+          "file": "C:\\Users\\micha\\לימודים שנה ב\\Malka Brook\\Angular_Learning_center\\.github\\instructions\\data-and-services.md",
+          "anchor": "## Data sources and boundaries",
+          "line_range": [
+            9,
+            13
+          ]
+        },
+        "observed_at": "2023-10-26"
+      },
+      {
+        "id": "navbar-layout",
+        "title": "Navbar Layout",
+        "summary": "The navbar is in normal document flow and is not CSS-fixed or sticky.",
+        "tags": [
+          "layout",
+          "UI"
+        ],
+        "source": {
+          "tool": "GitHub Copilot",
+          "file": "C:\\Users\\micha\\לימודים שנה ב\\Malka Brook\\Angular_Learning_center\\.github\\instructions\\ui-and-translations.md",
+          "anchor": "Navbar",
+          "line_range": [
+            2,
+            3
+          ]
+        },
+        "observed_at": "N/A"
+      },
+      {
+        "id": "course-list-rtl",
+        "title": "Course List RTL",
+        "summary": "The course list uses an RTL section with a centered column up to 900 px wide.",
+        "tags": [
+          "RTL",
+          "UI"
+        ],
+        "source": {
+          "tool": "GitHub Copilot",
+          "file": "C:\\Users\\micha\\לימודים שנה ב\\Malka Brook\\Angular_Learning_center\\.github\\instructions\\ui-and-translations.md",
+          "anchor": "Course list and detail pages",
+          "line_range": [
+            10
+          ]
+        },
+        "observed_at": "N/A"
+      },
+      {
+        "id": "course-detail-rtl",
+        "title": "Course Detail RTL",
+        "summary": "The course detail page uses an RTL centered column up to 700 px wide.",
+        "tags": [
+          "RTL",
+          "UI"
+        ],
+        "source": {
+          "tool": "GitHub Copilot",
+          "file": "C:\\Users\\micha\\לימודים שנה ב\\Malka Brook\\Angular_Learning_center\\.github\\instructions\\ui-and-translations.md",
+          "anchor": "Course list and detail pages",
+          "line_range": [
+            11
+          ]
+        },
+        "observed_at": "N/A"
+      }
+    ],
+    "rules": [
+      {
+        "id": "component-structure",
+        "rule": "All components are in components/<name>/ with .ts, .html, .css, and .spec.ts files.",
+        "scope": "Component Structure",
+        "notes": "N/A",
+        "source": {
+          "tool": "Claude Code",
+          "file": "C:\\Users\\micha\\לימודים שנה ב\\Malka Brook\\Angular_Learning_center\\.claude\\docs\\architecture.md",
+          "anchor": "## Components",
+          "line_range": [
+            1,
+            2
+          ]
+        },
+        "observed_at": "N/A"
+      },
+      {
+        "id": "course-detail-flow",
+        "rule": "CourseDetailComponent reads id with Number(route.snapshot.paramMap.get('id')) and looks it up through the service.",
+        "scope": "Course Detail Flow",
+        "notes": "N/A",
+        "source": {
+          "tool": "Claude Code",
+          "file": "C:\\Users\\micha\\לימודים שנה ב\\Malka Brook\\Angular_Learning_center\\.claude\\docs\\architecture.md",
+          "anchor": "### Course detail flow",
+          "line_range": [
+            1,
+            2
+          ]
+        },
+        "observed_at": "N/A"
+      },
+      {
+        "id": "navbar-links-style",
+        "rule": "Links: no underline, padding: 0.5rem 0.75rem, border-radius: 4px, and a 0.2s background transition on hover.",
+        "scope": "Navbar links",
+        "notes": null,
+        "source": {
+          "tool": "Claude Code",
+          "file": "C:\\Users\\micha\\לימודים שנה ב\\Malka Brook\\Angular_Learning_center\\.claude\\docs\\design.md",
+          "anchor": "## Components and layout",
+          "line_range": [
+            12
+          ]
+        },
+        "observed_at": null
+      },
+      {
+        "id": "navbar-active-link",
+        "rule": "The active link is marked with routerLinkActive=\"active-link\".",
+        "scope": "Navbar links",
+        "notes": null,
+        "source": {
+          "tool": "Claude Code",
+          "file": "C:\\Users\\micha\\לימודים שנה ב\\Malka Brook\\Angular_Learning_center\\.claude\\docs\\design.md",
+          "anchor": "## Components and layout",
+          "line_range": [
+            13
+          ]
+        },
+        "observed_at": null
+      },
+      {
+        "id": "navbar-responsive",
+        "rule": "At max-width: 768px the bar and the links stack vertically, and each link fills the full width.",
+        "scope": "Navbar",
+        "notes": null,
+        "source": {
+          "tool": "Claude Code",
+          "file": "C:\\Users\\micha\\לימודים שנה ב\\Malka Brook\\Angular_Learning_center\\.claude\\docs\\design.md",
+          "anchor": "## Components and layout",
+          "line_range": [
+            14
+          ]
+        },
+        "observed_at": null
+      },
+      {
+        "id": "Component class names",
+        "rule": "Component class names mostly have no 'Component' suffix.",
+        "scope": "Component naming convention",
+        "notes": null,
+        "source": {
+          "tool": "Claude Code",
+          "file": "CLAUDE.md",
+          "anchor": "## Conventions",
+          "line_range": [
+            38,
+            39
+          ]
+        },
+        "observed_at": null
+      },
+      {
+        "id": "Component Style Budget",
+        "rule": "The 'anyComponentStyle' budget in production build warns at 4kB and errors at 8kB per component stylesheet.",
+        "scope": "Production build style budget",
+        "notes": null,
+        "source": {
+          "tool": "Claude Code",
+          "file": "CLAUDE.md",
+          "anchor": "## Conventions",
+          "line_range": [
+            42,
+            43
+          ]
+        },
+        "observed_at": null
+      },
+      {
+        "id": "course-model-contract",
+        "rule": "Keep the Course contract and both course consumers in sync when changing course fields.",
+        "scope": "Course model and consumers",
+        "notes": "Ensure consistency between the Course interface and its consumers.",
+        "source": {
+          "tool": "GitHub Copilot",
+          "file": "C:\\Users\\micha\\לימודים שנה ב\\Malka Brook\\Angular_Learning_center\\.github\\instructions\\data-and-services.md",
+          "anchor": "## Course model",
+          "line_range": [
+            16,
+            17
+          ]
+        },
+        "observed_at": "2023-10-26"
+      },
+      {
+        "id": "route-parameter-type-conversion",
+        "rule": "Keep the route parameter type conversion explicit; route parameters are strings, while model IDs are numbers.",
+        "scope": "Routing and data modeling",
+        "notes": "Ensure clear type conversion for route parameters and model IDs.",
+        "source": {
+          "tool": "GitHub Copilot",
+          "file": "C:\\Users\\micha\\לימודים שנה ב\\Malka Brook\\Angular_Learning_center\\.github\\instructions\\data-and-services.md",
+          "anchor": "## Course page data flow",
+          "line_range": [
+            33,
+            34
+          ]
+        },
+        "observed_at": "2023-10-26"
+      },
+      {
+        "id": "component-stylesheet-size",
+        "rule": "Keep component stylesheet size in mind: the production `anyComponentStyle` budget warns at 4 kB and errors at 8 kB.",
+        "scope": "Component Stylesheets",
+        "notes": "Ensure that component stylesheets do not exceed the specified size limits.",
+        "source": {
+          "tool": "GitHub Copilot",
+          "file": "C:\\Users\\micha\\לימודים שנה ב\\Malka Brook\\Angular_Learning_center\\.github\\instructions\\ui-and-translations.md",
+          "anchor": "Styling conventions and palette",
+          "line_range": [
+            15
+          ]
+        },
+        "observed_at": "N/A"
+      },
+      {
+        "id": "hardcoded-colors",
+        "rule": "Colors are hard-coded; there are no shared CSS variables, global font declarations, or CSS reset.",
+        "scope": "Styling",
+        "notes": "Use hard-coded colors instead of shared CSS variables, global font declarations, or CSS reset.",
+        "source": {
+          "tool": "GitHub Copilot",
+          "file": "C:\\Users\\micha\\לימודים שנה ב\\Malka Brook\\Angular_Learning_center\\.github\\instructions\\ui-and-translations.md",
+          "anchor": "Styling conventions and palette",
+          "line_range": [
+            16
+          ]
+        },
+        "observed_at": "N/A"
+      },
+      {
+        "id": "hardcoded-text",
+        "rule": "Most user-facing copy is hard-coded directly in Angular templates, with course and book names supplied by TypeScript.",
+        "scope": "Text and Language",
+        "notes": "Use hard-coded text and TypeScript-supplied course and book names.",
+        "source": {
+          "tool": "GitHub Copilot",
+          "file": "C:\\Users\\micha\\לימודים שנה ב\\Malka Brook\\Angular_Learning_center\\.github\\instructions\\ui-and-translations.md",
+          "anchor": "Language and text direction",
+          "line_range": [
+            1
+          ]
+        },
+        "observed_at": "N/A"
+      }
+    ],
+    "warnings": [
+      {
+        "id": "unknown-urls",
+        "area": "Routing",
+        "message": "Unknown URLs go to the home page.",
+        "severity": "medium",
+        "source": {
+          "tool": "Claude Code",
+          "file": "C:\\Users\\micha\\לימודים שנה ב\\Malka Brook\\Angular_Learning_center\\.claude\\docs\\architecture.md",
+          "anchor": "## Routing (app.routes.ts)",
+          "line_range": [
+            1,
+            2
+          ]
+        },
+        "observed_at": "N/A"
+      },
+      {
+        "id": "lesson-link-highlighted",
+        "area": "Routing",
+        "message": "The 'שיעורים' (lessons) link is never highlighted.",
+        "severity": "medium",
+        "source": {
+          "tool": "Claude Code",
+          "file": "C:\\Users\\micha\\לימודים שנה ב\\Malka Brook\\Angular_Learning_center\\.claude\\docs\\architecture.md",
+          "anchor": "## Routing (app.routes.ts)",
+          "line_range": [
+            3,
+            4
+          ]
+        },
+        "observed_at": "N/A"
+      },
+      {
+        "id": "no-i18n",
+        "area": "Interface language and text direction",
+        "message": "No Angular i18n ($localize) or translation library is used. All text is hard-coded Hebrew in the templates and in CourseService and Registration.books.",
+        "severity": "medium",
+        "source": {
+          "tool": "Claude Code",
+          "file": "C:\\Users\\micha\\לימודים שנה ב\\Malka Brook\\Angular_Learning_center\\.claude\\docs\\design.md",
+          "anchor": "## Interface language and text direction",
+          "line_range": [
+            23
+          ]
+        },
+        "observed_at": null
+      },
+      {
+        "id": "rtl-not-set-for-whole-app",
+        "area": "Interface language and text direction",
+        "message": "RTL isn't set up for the whole app, which is the main design gap.",
+        "severity": "medium",
+        "source": {
+          "tool": "Claude Code",
+          "file": "C:\\Users\\micha\\לימודים שנה ב\\Malka Brook\\Angular_Learning_center\\.claude\\docs\\design.md",
+          "anchor": "## Interface language and text direction",
+          "line_range": [
+            25
+          ]
+        },
+        "observed_at": null
+      },
+      {
+        "id": "async-data-representation",
+        "area": "Data-flow conventions for future changes",
+        "message": "If the service starts returning asynchronous data, represent loading and error states explicitly in the components instead of assuming synchronous arrays or objects.",
+        "severity": "medium",
+        "source": {
+          "tool": "GitHub Copilot",
+          "file": "C:\\Users\\micha\\לימודים שנה ב\\Malka Brook\\Angular_Learning_center\\.github\\instructions\\data-and-services.md",
+          "anchor": "## Data-flow conventions for future changes",
+          "line_range": [
+            37,
+            39
+          ]
+        },
+        "observed_at": "2023-10-26"
+      },
+      {
+        "id": "persistence-or-backend-submission",
+        "area": "Data-flow conventions for future changes",
+        "message": "Add persistence or backend submission through a clearly defined service boundary; do not imply that the current success message represents a network submission.",
+        "severity": "medium",
+        "source": {
+          "tool": "GitHub Copilot",
+          "file": "C:\\Users\\micha\\לימודים שנה ב\\Malka Brook\\Angular_Learning_center\\.github\\instructions\\data-and-services.md",
+          "anchor": "## Data-flow conventions for future changes",
+          "line_range": [
+            40,
+            42
+          ]
+        },
+        "observed_at": "2023-10-26"
+      },
+      {
+        "id": "empty-global-styles",
+        "area": "Global Styles",
+        "message": "The app is a standalone Angular application with hand-written, component-scoped CSS; it does not use a component library or an i18n/translation framework.",
+        "severity": "medium",
+        "source": {
+          "tool": "GitHub Copilot",
+          "file": "C:\\Users\\micha\\לימודים שנה ב\\Malka Brook\\Angular_Learning_center\\.github\\instructions\\ui-and-translations.md",
+          "anchor": "Application shell and page layout",
+          "line_range": [
+            2
+          ]
+        },
+        "observed_at": "N/A"
+      },
+      {
+        "id": "empty-registration-stylesheet",
+        "area": "Registration Page",
+        "message": "The registration component's stylesheet is empty.",
+        "severity": "medium",
+        "source": {
+          "tool": "GitHub Copilot",
+          "file": "C:\\Users\\micha\\לימודים שנה ב\\Malka Brook\\Angular_Learning_center\\.github\\instructions\\ui-and-translations.md",
+          "anchor": "Styling conventions and palette",
+          "line_range": [
+            18
+          ]
+        },
+        "observed_at": "N/A"
+      }
+    ]
+  }
+}
